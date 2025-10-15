@@ -16,4 +16,9 @@ public class HelloController {
     public String helloOne() {
         return "Hello from ONE!";
     }
+
+    @GetMapping("/helloTags")
+    public String helloTag() {
+        return "Hello from Tag";
+    }
 }
