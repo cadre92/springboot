@@ -10,5 +10,10 @@ public class HelloController {
     public String hello() {
         return "Hello Spring Boot!";
     }
-    //hello
+
+
+    @GetMapping("/helloOne")
+    public String helloOne() {
+        return "Hello from ONE!";
+    }
 }
